@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SkillShikar – Learn • Build • Earn</title>
+
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<!-- 🔹 LOTTIE -->
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary:'#0b1f44',
+        accent:'#facc15'
+      }
+    }
+  }
+}
+</script>
+
+<style>
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#071b38,#0c2f63,#0e3b7f);
+  color:#fff;
+}
+.glass{
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(14px);
+}
+.btn-accent{
+  background:#facc15;
+  color:#0b1f44;
+}
+.card-hover{transition:.35s;}
+.card-hover:hover{transform:translateY(-10px);}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 bg-black/30 backdrop-blur">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center text-primary font-bold">SS</div>
+      <div>
+        <div class="font-bold">SkillShikar</div>
+        <div class="text-xs text-white/70">Learn • Build • Earn</div>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 items-center">
+      <a class="hover:text-accent">Packages</a>
+      <a class="hover:text-accent">Jobs</a>
+      <a class="hover:text-accent">Blog</a>
+      <button class="btn-accent px-4 py-2 rounded-full font-semibold">Login</button>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+
+  <!-- LEFT -->
+  <div>
+    <span class="glass px-3 py-1 rounded-full text-sm inline-block mb-4">
+      India’s #1 Learning & Earning
+    </span>
+
+    <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+      Transform your skills into income —
+      <span class="text-accent">learn, build, earn.</span>
+    </h1>
+
+    <p class="text-white/80 mt-4 max-w-xl">
+      Non-voice freelancing, data annotation & in-house job opportunities.
+    </p>
+
+    <div class="flex gap-4 mt-6 flex-wrap">
+      <button class="btn-accent px-6 py-3 rounded-full font-semibold hover:scale-105 transition">
+        Explore Tasks
+      </button>
+      <button class="border-2 border-accent text-accent px-6 py-3 rounded-full hover:bg-accent hover:text-primary transition">
+        Explore Jobs
+      </button>
+    </div>
+
+    <!-- 🔹 LOTTIE STEPS -->
+    <div class="grid grid-cols-3 gap-4 mt-8">
+      <div class="glass p-4 rounded-xl text-center">
+        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_touohxv0.json"
+          background="transparent" speed="1" loop autoplay class="w-16 h-16 mx-auto"></lottie-player>
+        <p class="mt-2 text-sm">Enroll</p>
+      </div>
+
+      <div class="glass p-4 rounded-xl text-center">
+        <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_yd8fbnml.json"
+          background="transparent" speed="1" loop autoplay class="w-16 h-16 mx-auto"></lottie-player>
+        <p class="mt-2 text-sm">Learn</p>
+      </div>
+
+      <div class="glass p-4 rounded-xl text-center">
+        <lottie-player src="https://assets3.lottiefiles.com/packages/lf20_q5pk6p1k.json"
+          background="transparent" speed="1" loop autoplay class="w-16 h-16 mx-auto"></lottie-player>
+        <p class="mt-2 text-sm">Get Paid</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="flex justify-center relative">
+    <!-- 🔹 HERO LOTTIE -->
+    <lottie-player
+      src="https://assets6.lottiefiles.com/packages/lf20_kkflmtur.json"
+      background="transparent"
+      speed="1"
+      loop
+      autoplay
+      class="w-80 h-80 md:w-96 md:h-96">
+    </lottie-player>
+  </div>
+
+</section>
+
+<!-- PACKAGES -->
+<section class="max-w-6xl mx-auto px-6 py-16 text-center">
+  <h2 class="text-3xl font-bold mb-10">Our Packages</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="glass p-6 rounded-2xl card-hover">
+      <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_6nmaz8ea.json"
+        class="w-24 h-24 mx-auto" loop autoplay></lottie-player>
+      <h3 class="text-accent font-bold mt-4">Basic</h3>
+      <p class="mt-2">₹299</p>
+      <button class="btn-accent w-full mt-4 py-3 rounded-full">Choose</button>
+    </div>
+
+    <div class="glass p-6 rounded-2xl card-hover border-2 border-accent">
+      <lottie-player src="https://assets8.lottiefiles.com/packages/lf20_jcikwtux.json"
+        class="w-24 h-24 mx-auto" loop autoplay></lottie-player>
+      <h3 class="text-accent font-bold mt-4">Dynamic</h3>
+      <p class="mt-2">₹499</p>
+      <button class="btn-accent w-full mt-4 py-3 rounded-full">Get Started</button>
+    </div>
+
+    <div class="glass p-6 rounded-2xl card-hover">
+      <lottie-player src="https://assets5.lottiefiles.com/packages/lf20_kcsr6fcp.json"
+        class="w-24 h-24 mx-auto" loop autoplay></lottie-player>
+      <h3 class="text-accent font-bold mt-4">Prime</h3>
+      <p class="mt-2">₹999</p>
+      <button class="btn-accent w-full mt-4 py-3 rounded-full">Choose</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="max-w-5xl mx-auto px-6 py-12">
+  <div class="glass p-6 rounded-xl flex flex-col md:flex-row items-center gap-6">
+    <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_8qk4b9cf.json"
+      class="w-32 h-32" loop autoplay></lottie-player>
+    <div class="flex-1">
+      <h3 class="text-xl font-bold">Register for Free Masterclasses</h3>
+      <p class="text-white/70">Weekly sessions with industry experts</p>
+    </div>
+    <button class="btn-accent px-6 py-3 rounded-full font-semibold">
+      Register Now
+    </button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black/30 py-10 text-center text-white/70">
+  © 2026 SkillShikar • All rights reserved
+</footer>
+
+<script>
+gsap.from("section",{opacity:0,y:40,duration:1,stagger:.15,
+scrollTrigger:{trigger:"section",start:"top 85%"}});
+</script>
+
+</body>
+</html>
